@@ -1,0 +1,92 @@
+
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f2f2f2;
+  display: flex;
+}
+
+nav {
+  width: 80px;
+  background-color: #ed7c7c;
+  padding-top: 10px;
+  height: 100vh;
+ }
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.foto-perfil {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.usuario-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.perfil {
+  margin: 50px auto;
+  background-color: #fff;
+  width: 600px;
+  padding: 30px;
+  border-radius: 19px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.perfil h3 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.perfil button {
+  padding: 5px 10px;
+  margin-bottom: 10px;
+  background-color: #e90d0d;
+  color: #fff;
+  border-radius: 6px;
+}
+
+.perfil textarea {
+  width: 100%;
+  height: 60px;
+  margin: 15px 0;
+  }
+
+.postagem1, .postagem2 {
+  border-top: 4px solid #e0e0e0;
+  padding-top: 12px;
+  margin-top: 12px;
+}
+
+.postagem1 h4, .postagem2 h4 {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.postagem1 h5, .postagem2 h5 {
+  margin: 10px 0;
+  font-size: 15px;
+  font-family: Arial;
+  font-weight: normal;
+  }
+
+.postagem1 p, .postagem2 p {
+  font-size: 13px;
+  color: #666;
+  margin: 3px 0;
+}
+
